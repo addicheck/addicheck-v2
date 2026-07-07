@@ -1,0 +1,237 @@
+{
+  "lang": "en",
+  "langName": "English",
+  "switchLang": "中文",
+
+  "nav": {
+    "home": "Home",
+    "search": "Search",
+    "analyze": "Label Analyzer",
+    "list": "All Additives",
+    "brand": "AddiCheck",
+    "slogan": "Science-based food additive lookup",
+    "stories": "Fun Facts"
+  },
+
+  "home": {
+    "heroTitle": "What's really in<br>your food?",
+    "heroSubtitle": "Based on GB 2760-2024 national standard. Check food additive safety info.",
+    "heroTagline": "No fear-mongering. Just science.",
+    "searchPlaceholder": "Search additives, e.g. Aspartame, Potassium Sorbate, Citric Acid...",
+    "searchBtn": "Search",
+    "hotTitle": "Trending Searches",
+    "dailyTitle": "Fun Facts",
+    "dailyReadMore": "Read More →",
+    "categoriesTitle": "Browse by Function",
+    "noSuggestions": "No matching additives found"
+  },
+
+  "detail": {
+    "breadcrumbHome": "Home",
+    "breadcrumbAll": "All",
+    "eCodeLabel": "E-Number",
+    "casLabel": "CAS No.",
+    "categoryLabel": "Function",
+    "aliasLabel": "Aliases",
+    "standardAdi": "Standard ADI",
+    "perKgLimit": "i.e., no more than",
+    "plainExplain": "Plain Language Guide",
+    "safetyEval": "Safety Assessment",
+    "adiTitle": "Acceptable Daily Intake (ADI)",
+    "adiPerKg": "mg/kg body weight/day",
+    "adiAdult": "For a 60kg adult",
+    "adiLessOrEqual": "≤",
+    "adiUnit": "g",
+    "adiSource": "Source: JECFA evaluation",
+    "safetyTitle": "Safety Level",
+    "safetyClass": "Classification",
+    "safetyInterval": "ADI Range",
+    "safetySource": "Sources",
+    "safetyScore": "Safety Score",
+    "safetyScoreOutOf": "/ 100",
+    "functionTitle": "Function",
+    "tagsTitle": "Common Uses",
+    "foodsTitle": "Commonly Found In",
+    "limitTitle": "National Standard Limits",
+    "limitProduct": "Food",
+    "limitMax": "Max Level",
+    "sideEffectsTitle": "Potential Risks",
+    "controversyTitle": "Controversy",
+    "controversyWhy": "Why is it controversial?",
+    "controversyTimeline": "Key Events Timeline",
+    "controversyVerdict": "Current Scientific Consensus",
+    "statusTitle": "Regulatory Status",
+    "relatedTitle": "Similar Additives",
+    "learnMore": "Want to Learn More?",
+    "learnAnalyze": "Analyze a Label",
+    "learnAnalyzeDesc": "Paste an ingredient list to identify all additives",
+    "learnViewAll": "View All Additives",
+    "learnViewAllDesc": "Browse all additives in our database",
+    "learnCategory": "Category Overview",
+    "learnCategoryDesc": "Explore all additives in this category",
+    "shelfTitle": "Additive Shelf",
+    "shelfDesc": "Tap below to switch categories and browse additives",
+    "shelfAll": "All",
+    "shelfCurrent": "Current",
+    "notFound": "Additive not found",
+    "notFoundDesc": "Please check the link or search from the homepage",
+    "backHome": "Back to Home",
+    "mgPerKg": "mg/kg",
+    "gPerKg": "g/kg",
+    "dataIncompleteTitle": "📋 Data In Progress",
+    "dataIncompleteDesc": "Safety assessment data for this additive is still being collected. The following shows currently available basic information. We will continue to update — please check back later.",
+    "dataIncompleteEn": ""
+  },
+
+  "search": {
+    "title": "Search Additives",
+    "placeholder": "Enter name, alias, or E-number...",
+    "btn": "Search",
+    "noResults": "No results for",
+    "noResults2": "",
+    "noResultsHint": "Try: Aspartame, Citric Acid, Potassium Sorbate...",
+    "hotSearch": "Trending",
+    "resultsCount": "results for",
+    "resultsCountUnit": "results",
+    "resultsCount2": "results"
+  },
+
+  "analyze": {
+    "title": "Ingredient Label Analyzer",
+    "subtitle": "Paste a food ingredient list to identify additives and evaluate safety",
+    "placeholder": "Paste ingredient list here...\n\nExample:\nWater, Sugar, High Fructose Corn Syrup, Citric Acid, Sodium Citrate, Potassium Sorbate, Aspartame, Acesulfame Potassium",
+    "btn": "Analyze",
+    "tip": "Tip: Ctrl + Enter to analyze",
+    "loading": "Identifying additives in ingredient list...",
+    "resultNone": "No Additives Detected",
+    "resultNoneDesc": "No food additives from our database were found in this ingredient list. This may be because:",
+    "resultNoneReason1": "The product doesn't contain common additives;",
+    "resultNoneReason2": "The additive uses a name not yet in our database. We update regularly.",
+    "resultSafe": "Safe",
+    "resultCaution": "Caution",
+    "resultWarning": "Warning",
+    "resultFound": "Found",
+    "resultFoundUnit": "additives",
+    "resultWarnPrefix": "Found",
+    "resultWarnSuffix": "additives requiring caution",
+    "resultWarnSuggest": "We recommend reviewing the details.",
+    "resultCautionPrefix": "of which",
+    "resultCautionSuffix": "require attention.",
+    "resultAllSafe": "All are within national standard limits.",
+    "viewDetail": "View Details"
+  },
+
+  "list": {
+    "title": "All Food Additives",
+    "count": "Database contains",
+    "countUnit": "food additives",
+    "countNote": "(updated regularly)",
+    "filterPlaceholder": "Filter by name or category...",
+    "noMatch": "No matching additives",
+    "sortByName": "Sort by name",
+    "sortBySafety": "Sort by safety"
+  },
+
+  "category": {
+    "title": "Food Additives",
+    "backToList": "View All",
+    "countUnit": "items",
+    "notFound": "No data for this category"
+  },
+
+  "safety": {
+    "safe": "Safe",
+    "caution": "Caution",
+    "warning": "Warning",
+    "safeFull": "Safe",
+    "cautionFull": "Caution",
+    "warningFull": "Warning",
+    "safeIcon": "✅",
+    "cautionIcon": "⚠️",
+    "warningIcon": "🔴"
+  },
+
+  "footer": {
+    "feedbackTitle": "Got feedback? Tell us directly",
+    "feedbackDesc": "Found a data error? Want a new feature? Just want to chat? No subject line or contact info needed — just write.",
+    "feedbackPlaceholder": "E.g.: Aspartame ADI seems wrong / Can you add barcode scanning? / This text is hard to read...",
+    "feedbackFile": "Attach a screenshot (optional)",
+    "feedbackSubmit": "Send Feedback",
+    "feedbackSuccess": "Received, thank you!",
+    "feedbackSending": "Sending...",
+    "feedbackNotConfigured": "Feedback not configured yet.",
+    "feedbackFail": "Failed to send. Please check your connection and try again.",
+    "aboutTitle": "About AddiCheck",
+    "aboutDesc": "Based on GB 2760-2024 and US FDA standards for food additive uses, providing scientific and accurate food additive inquiry services. No fear-mongering, no anxiety — just science-based facts.",
+    "sourceTitle": "Data Sources",
+    "source1": "GB 2760-2024 Standard",
+    "source2": "WHO/JECFA Evaluations",
+    "source3": "China National Center for Food Safety Risk Assessment",
+    "source4": "US FDA Food Additive List",
+    "disclaimerTitle": "Disclaimer",
+    "disclaimerDesc": "Information provided is for reference only and does not constitute medical or food safety advice. Consult professionals for specific concerns.",
+    "copyright": "&copy; 2026 AddiCheck — Science-based Food Additive Lookup"
+  },
+
+  "stories": {
+    "title": "Fun Facts",
+    "readMore": "Read More →",
+    "viewAll": "View More Stories",
+    "story": "Story",
+    "science": "Science",
+    "source": "Source",
+    "relatedAdditives": "Related Additives",
+    "noStories": "No content yet"
+  },
+
+  "categories": {
+    "preservative": "Preservatives",
+    "colorant": "Colorants",
+    "sweetener": "Sweeteners",
+    "antioxidant": "Antioxidants",
+    "thickener": "Thickeners",
+    "emulsifier": "Emulsifiers",
+    "acidity-regulator": "Acidity Regulators",
+    "flavor-enhancer": "Flavor Enhancers",
+    "color-fixative": "Color Fixatives",
+    "leavening-agent": "Leavening Agents",
+    "humectant": "Humectants",
+    "anti-caking": "Anti-caking Agents",
+    "flour-treatment": "Flour Treatment Agents",
+    "coating-agent": "Coating Agents",
+    "coagulant": "Coagulants",
+    "bleaching-agent": "Bleaching Agents",
+    "gum-base": "Gum Base",
+    "stabilizer": "Stabilizers",
+    "enzyme-preparation": "Enzyme Preparations",
+    "flavoring": "Flavorings"
+  },
+
+  "404": {
+    "title": "Page Not Found",
+    "desc": "This additive hasn't been added to our database yet, or the page doesn't exist.",
+    "hint": "Our database is continuously updated. Check back later or explore other additives.",
+    "backHome": "Back to Home"
+  },
+
+  "safetyClass": {
+    "adiEstablished": "ADI established or unnecessary — strong long-term safety evidence",
+    "adiEstablishedLimited": "ADI established but with stricter limits — monitor intake",
+    "adiLow": "ADI very low or no adequate ADI — use with caution"
+  },
+
+  "safetyInterval": {
+    "unlimited": "ADI not limited (wide safe intake range)",
+    "high": "ADI ≥ 20 mg/kg body weight/day",
+    "medium": "ADI 1–20 mg/kg body weight/day",
+    "low": "ADI < 1 mg/kg body weight/day",
+    "notSet": "ADI not established"
+  },
+
+  "share": {
+    "whatsapp": "Share on WhatsApp",
+    "twitter": "Share on Twitter",
+    "copyLink": "Copy Link",
+    "copied": "Copied!"
+  }
+}

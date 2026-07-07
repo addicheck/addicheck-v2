@@ -1,0 +1,237 @@
+{
+  "lang": "zh",
+  "langName": "中文",
+  "switchLang": "English",
+
+  "nav": {
+    "home": "首页",
+    "search": "搜索",
+    "analyze": "配料表解读",
+    "list": "全部列表",
+    "brand": "添加查查",
+    "slogan": "基于科学的食品添加剂查询",
+    "stories": "趣味小知识"
+  },
+
+  "home": {
+    "heroTitle": "你吃的食品里<br>都加了什么？",
+    "heroSubtitle": "基于 GB 2760-2024 国家标准，查添加剂安全信息",
+    "heroTagline": "不制造焦虑，只说科学事实",
+    "searchPlaceholder": "输入添加剂名称，如：阿斯巴甜、山梨酸钾、日落黄...",
+    "searchBtn": "查一查",
+    "hotTitle": "大家都在搜",
+    "dailyTitle": "趣味小知识",
+    "dailyReadMore": "点击阅读 →",
+    "categoriesTitle": "按功能分类浏览",
+    "noSuggestions": "未找到匹配的添加剂"
+  },
+
+  "detail": {
+    "breadcrumbHome": "首页",
+    "breadcrumbAll": "全部",
+    "eCodeLabel": "E编号",
+    "casLabel": "CAS号",
+    "categoryLabel": "功能类别",
+    "aliasLabel": "别名",
+    "standardAdi": "国标 ADI",
+    "perKgLimit": "即每 kg 体重每天不超过",
+    "plainExplain": "白话解读",
+    "safetyEval": "安全性评价",
+    "adiTitle": "每日允许摄入量 (ADI)",
+    "adiPerKg": "mg/kg 体重/天",
+    "adiAdult": "60kg 成人每天",
+    "adiLessOrEqual": "≤",
+    "adiUnit": "g",
+    "adiSource": "数据来源：JECFA 评估",
+    "safetyTitle": "安全等级",
+    "safetyClass": "等级分类",
+    "safetyInterval": "安全区间",
+    "safetySource": "数据来源",
+    "safetyScore": "安全评分",
+    "safetyScoreOutOf": "分 / 100",
+    "functionTitle": "主要功能",
+    "tagsTitle": "常见用途",
+    "foodsTitle": "在这些食品中常见",
+    "limitTitle": "国标使用限量",
+    "limitProduct": "食品",
+    "limitMax": "最大用量",
+    "sideEffectsTitle": "需注意的风险",
+    "controversyTitle": "争议说明",
+    "controversyWhy": "为什么有争议？",
+    "controversyTimeline": "关键事件时间线",
+    "controversyVerdict": "当前科学共识",
+    "statusTitle": "法规状态",
+    "relatedTitle": "同类其他添加剂",
+    "learnMore": "想进一步了解？",
+    "learnAnalyze": "分析配料表",
+    "learnAnalyzeDesc": "粘贴配料表，自动识别全部添加剂",
+    "learnViewAll": "查看全部列表",
+    "learnViewAllDesc": "浏览所有添加剂信息",
+    "learnCategory": "分类大全",
+    "learnCategoryDesc": "了解同类所有添加剂",
+    "shelfTitle": "添加剂货架",
+    "shelfDesc": "点击下方切换类别，查看不同添加剂",
+    "shelfAll": "全部",
+    "shelfCurrent": "当前",
+    "notFound": "添加剂信息未找到",
+    "notFoundDesc": "请检查链接或返回首页搜索",
+    "backHome": "返回首页",
+    "mgPerKg": "mg/kg",
+    "gPerKg": "g/kg",
+    "dataIncompleteTitle": "📋 数据完善中",
+    "dataIncompleteDesc": "该添加剂的安全评估数据尚在收集中，以下为目前已知的基础信息。我们将持续更新，请关注后续版本。",
+    "dataIncompleteEn": "Safety assessment data for this additive is still being collected. The following is basic information currently available. We will continue to update."
+  },
+
+  "search": {
+    "title": "搜索添加剂",
+    "placeholder": "输入名称、别名、拼音或 E 编号...",
+    "btn": "搜索",
+    "noResults": "未找到与",
+    "noResults2": "相关的食品添加剂",
+    "noResultsHint": "试试：山梨酸钾、阿斯巴甜、柠檬酸、日落黄...",
+    "hotSearch": "大家都在搜",
+    "resultsCount": "的结果",
+    "resultsCountUnit": "条",
+    "resultsCount2": "条"
+  },
+
+  "analyze": {
+    "title": "配料表解读",
+    "subtitle": "粘贴食品配料表，自动识别添加剂并评估安全性",
+    "placeholder": "从这里粘贴配料表...\n\n例如：\n水、白砂糖、果葡糖浆、柠檬酸、柠檬酸钠、山梨酸钾、阿斯巴甜（含苯丙氨酸）、安赛蜜",
+    "btn": "开始分析",
+    "tip": "提示：Ctrl + Enter 快速分析",
+    "loading": "正在识别配料表中的添加剂...",
+    "resultNone": "未识别到添加剂",
+    "resultNoneDesc": "在这份配料表中没有找到数据库中的食品添加剂。这可能是因为：",
+    "resultNoneReason1": "配料表不包含常见添加剂；",
+    "resultNoneReason2": "添加剂使用了我们暂未收录的名称。数据库持续更新中。",
+    "resultSafe": "安全",
+    "resultCaution": "需注意",
+    "resultWarning": "需警惕",
+    "resultFound": "共识别",
+    "resultFoundUnit": "种添加剂",
+    "resultWarnPrefix": "发现",
+    "resultWarnSuffix": "种需要警惕的添加剂",
+    "resultWarnSuggest": "建议仔细查看详情。",
+    "resultCautionPrefix": "其中",
+    "resultCautionSuffix": "种需要关注。",
+    "resultAllSafe": "均在国家标准内安全使用。",
+    "viewDetail": "查看详情"
+  },
+
+  "list": {
+    "title": "全部食品添加剂列表",
+    "count": "共收录",
+    "countUnit": "种食品添加剂",
+    "countNote": "（数据持续更新中）",
+    "filterPlaceholder": "按名称或类别筛选...",
+    "noMatch": "无匹配的添加剂",
+    "sortByName": "按名称排序",
+    "sortBySafety": "按安全等级排序"
+  },
+
+  "category": {
+    "title": "类食品添加剂",
+    "backToList": "查看全部列表",
+    "countUnit": "种",
+    "notFound": "该分类暂无数据"
+  },
+
+  "safety": {
+    "safe": "安全",
+    "caution": "需注意",
+    "warning": "需警惕",
+    "safeFull": "安全",
+    "cautionFull": "需注意",
+    "warningFull": "需警惕",
+    "safeIcon": "✅",
+    "cautionIcon": "⚠️",
+    "warningIcon": "🔴"
+  },
+
+  "footer": {
+    "feedbackTitle": "有建议？直接告诉我们",
+    "feedbackDesc": "发现数据错误、想要新功能、或者只是想聊聊——不需要标题，不需要留联系方式，写几句就行。",
+    "feedbackPlaceholder": "比如：我发现阿斯巴甜的 ADI 写错了 / 希望加上扫码功能 / 页面这个字看不清...",
+    "feedbackFile": "附上图片（可选）",
+    "feedbackSubmit": "发送建议",
+    "feedbackSuccess": "已收到，谢谢！",
+    "feedbackSending": "发送中...",
+    "feedbackNotConfigured": "反馈功能尚未配置邮箱。",
+    "feedbackFail": "发送失败，请检查网络或稍后重试",
+    "aboutTitle": "关于添加查查",
+    "aboutDesc": "基于 GB 2760-2024及美国FDA标准《食品安全国家标准 食品添加剂使用标准》，提供科学、准确的食品添加剂查询服务。不制造焦虑，不贩卖恐惧，只提供基于科学的事实。",
+    "sourceTitle": "数据来源",
+    "source1": "GB 2760-2024 国标",
+    "source2": "WHO/JECFA 评估数据",
+    "source3": "国家食品安全风险评估中心",
+    "source4": "美国FDA食品添加剂清单",
+    "disclaimerTitle": "免责声明",
+    "disclaimerDesc": "本网站提供的信息仅供参考，不构成医疗或食品安全建议。具体问题请咨询专业机构。",
+    "copyright": "&copy; 2026 添加查查 - 基于科学的食品添加剂查询工具"
+  },
+
+  "stories": {
+    "title": "趣味小知识",
+    "readMore": "点击阅读 →",
+    "viewAll": "查看更多故事",
+    "story": "趣味故事",
+    "science": "科普知识",
+    "source": "来源",
+    "relatedAdditives": "相关添加剂",
+    "noStories": "暂无内容"
+  },
+
+  "categories": {
+    "preservative": "防腐剂",
+    "colorant": "着色剂",
+    "sweetener": "甜味剂",
+    "antioxidant": "抗氧化剂",
+    "thickener": "增稠剂",
+    "emulsifier": "乳化剂",
+    "acidity-regulator": "酸度调节剂",
+    "flavor-enhancer": "增味剂",
+    "color-fixative": "护色剂",
+    "leavening-agent": "膨松剂",
+    "humectant": "水分保持剂",
+    "anti-caking": "抗结剂",
+    "flour-treatment": "面粉处理剂",
+    "coating-agent": "被膜剂",
+    "coagulant": "凝固剂",
+    "bleaching-agent": "漂白剂",
+    "gum-base": "胶姆糖基础剂",
+    "stabilizer": "稳定剂",
+    "enzyme-preparation": "酶制剂",
+    "flavoring": "香料"
+  },
+
+  "404": {
+    "title": "页面未找到",
+    "desc": "这个添加剂还没收录，或者页面不存在",
+    "hint": "数据库持续更新中，你可以先看看其他的",
+    "backHome": "返回首页"
+  },
+
+  "safetyClass": {
+    "adiEstablished": "ADI 已建立或无需限定，长期安全性证据充分",
+    "adiEstablishedLimited": "ADI 已建立但限量较严格，需注意摄入量",
+    "adiLow": "ADI 极低或未设定 Adequate ADI，需谨慎使用"
+  },
+
+  "safetyInterval": {
+    "unlimited": "ADI 无需限定（安全摄入范围宽泛）",
+    "high": "ADI ≥ 20 mg/kg 体重/天",
+    "medium": "ADI 1–20 mg/kg 体重/天",
+    "low": "ADI < 1 mg/kg 体重/天",
+    "notSet": "ADI 未设定"
+  },
+
+  "share": {
+    "whatsapp": "分享到 WhatsApp",
+    "twitter": "分享到 Twitter",
+    "copyLink": "复制链接",
+    "copied": "已复制！"
+  }
+}
